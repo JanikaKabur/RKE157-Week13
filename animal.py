@@ -13,7 +13,7 @@ class Cat(Animal):
         print(f"{self.name}: Meow!")
 
     def sleep(self):
-        print(f"{self.name} is sleeping...")
+        print(f"{self.name} is sleeping....")
 
         self.hunger = self.hunger + 1
 
